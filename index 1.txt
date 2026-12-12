@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Calculadora del décimo cuarto sueldo 2027 Ecuador | Costa y Sierra</title>
+<meta name="description" content="Calcula gratis tu décimo cuarto sueldo en Ecuador con el básico de $500 de 2027. Costa y Galápagos (marzo) o Sierra y Amazonía (agosto), proporcional por días, jornada parcial y pago mensual.">
+<link rel="canonical" href="https://TU-PAGINA.vercel.app/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="es_EC">
+<meta property="og:title" content="Calculadora del décimo cuarto sueldo 2027 en Ecuador">
+<meta property="og:description" content="Mira al instante cuánto te toca de décimo cuarto, hasta cuándo te lo deben pagar y cómo se calcula.">
+<meta property="og:url" content="https://TU-PAGINA.vercel.app/">
+<meta name="theme-color" content="#ffd84a">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700;800&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"WebApplication","name":"Calculadora del décimo cuarto sueldo Ecuador","applicationCategory":"FinanceApplication","operatingSystem":"Web","inLanguage":"es-EC","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"description":"Calcula el décimo cuarto sueldo en Ecuador para Costa y Galápagos o Sierra y Amazonía, con el salario básico de 2027."}
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[
+{"@type":"Question","name":"¿Cuánto es el décimo cuarto sueldo en 2027?","acceptedAnswer":{"@type":"Answer","text":"Si trabajaste todo el período a tiempo completo, recibes un salario básico unificado completo: $500 en 2027. Si trabajaste menos tiempo o menos horas, recibes la parte proporcional."}},
+{"@type":"Question","name":"¿Cuándo se paga el décimo cuarto en la Costa y en la Sierra?","acceptedAnswer":{"@type":"Answer","text":"En la Costa y Galápagos se paga hasta el 15 de marzo y cubre del 1 de marzo al último día de febrero. En la Sierra y la Amazonía se paga hasta el 15 de agosto y cubre del 1 de agosto al 31 de julio."}},
+{"@type":"Question","name":"¿Cómo se calcula el décimo cuarto proporcional?","acceptedAnswer":{"@type":"Answer","text":"Se divide el salario básico para 360 y se multiplica por los días trabajados en el período. Es lo mismo que dividirlo para 12 y multiplicarlo por los meses trabajados."}},
+{"@type":"Question","name":"¿Me toca décimo cuarto si trabajo medio tiempo?","acceptedAnswer":{"@type":"Answer","text":"Sí. En jornada parcial el décimo cuarto es proporcional a tus horas. Por ejemplo, con 20 horas a la semana recibes la mitad de lo que recibiría alguien de 40 horas."}},
+{"@type":"Question","name":"¿Qué pasa si cobro el décimo cuarto cada mes?","acceptedAnswer":{"@type":"Answer","text":"Si lo recibes mensualizado, cada mes te pagan la doceava parte del básico y en marzo o agosto no te toca un pago aparte. Para cobrarlo todo junto, debes pedirlo por escrito a tu empleador."}},
+{"@type":"Question","name":"¿Qué pasa si salgo del trabajo antes de marzo o agosto?","acceptedAnswer":{"@type":"Answer","text":"Te deben pagar la parte proporcional del décimo cuarto al momento de tu salida, junto con tu liquidación."}}
+]}
+</script>
+<style>
+/* Misma familia visual que la calculadora de liquidación: blanco, tinta, amarillo detrás del total, Manrope. */
+:root{--blue:#1d5fd1;--y:#ffd84a;--bg:#fff;--ink:#101418;--mute:#5b6670;--line:#dfe3e7;--card:#f5f7f9;--bad:#a3261b}
+@supports (color:light-dark(#000,#fff)){:root{--bg:light-dark(#fff,#101418);--ink:light-dark(#101418,#eef1f4);--mute:light-dark(#5b6670,#9aa5b0);--line:light-dark(#dfe3e7,#2a323a);--card:light-dark(#f5f7f9,#171e25);--bad:light-dark(#a3261b,#ff8f80)}}
+:root{color-scheme:light dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Manrope,system-ui,sans-serif;overflow-x:clip}
+.band{padding:clamp(24px,4vw,56px) max(5vw,16px);max-width:1240px;margin:0 auto}
+h1{font-size:clamp(30px,5vw,46px);line-height:1.05;margin:0 0 10px;text-wrap:balance;font-weight:800;letter-spacing:-.01em}
+.lead{color:var(--mute);margin:0;max-width:62ch}
+.grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);grid-template-areas:"form sum" "form det";gap:20px 40px;align-items:start;margin-top:28px}
+#form{grid-area:form}#sum{grid-area:sum}#det{grid-area:det}
+@media(min-width:901px){#sum{position:sticky;top:16px}}
+@media(max-width:900px){.grid{grid-template-columns:minmax(0,1fr);grid-template-areas:"sum" "form" "det"}}
+fieldset{border:0;padding:0;margin:0 0 18px}
+label,.lab{display:block;font-weight:600;font-size:15px;margin-bottom:6px}
+.hint{color:var(--mute);font-size:13px;margin-top:5px}
+input,select{width:100%;font:inherit;font-size:16px;color:var(--ink);background:var(--bg);border:1.5px solid var(--line);border-radius:10px;padding:11px 12px;min-height:46px}
+input:focus,select:focus,button:focus-visible{outline:3px solid var(--y);outline-offset:1px;border-color:var(--ink)}
+.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+@media(max-width:420px){.two{grid-template-columns:minmax(0,1fr)}}
+.seg{display:flex;flex-wrap:wrap;gap:8px}
+.seg label{margin:0;font-weight:600;font-size:15px;border:1.5px solid var(--line);border-radius:999px;padding:10px 14px;min-height:44px;cursor:pointer;display:flex;align-items:center;color:var(--ink);background:var(--bg)}
+.seg input{position:absolute;opacity:0;width:1px;height:1px}
+.seg label.on{background:var(--blue);color:#fff;border-color:var(--blue)}
+.seg label:has(input:focus-visible){outline:3px solid var(--y)}
+.chk{display:flex;gap:10px;align-items:flex-start;font-weight:500;margin:0 0 10px;cursor:pointer}
+.chk input{width:22px;height:22px;min-height:0;margin:1px 0 0;flex:none;accent-color:var(--blue)}
+select{appearance:none;-webkit-appearance:none;padding-right:40px;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='14' height='9'%3E%3Cpath d='M1 1l6 6 6-6' fill='none' stroke='%231d5fd1' stroke-width='2.2'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right 14px center}
+select:focus{border-color:var(--blue);outline-color:var(--blue)}
+option,optgroup{color:#101418;background:#fff}
+#sum{background:var(--y);color:#101418;border-radius:16px;padding:22px 24px}
+#sum .k{font-weight:700;font-size:15px}
+#total{font-size:clamp(44px,8vw,64px);font-weight:800;line-height:1.05;margin:4px 0 6px;white-space:nowrap;font-variant-numeric:tabular-nums;transition:transform .2s}
+#sum .s{font-size:14px;opacity:.85}
+#sum .pago{font-size:14px;font-weight:700;margin-top:8px;background:rgba(255,255,255,.55);border-radius:8px;padding:6px 10px}
+#sum .pago:empty{display:none}
+.btns{display:flex;flex-wrap:wrap;gap:10px;margin-top:16px}
+button{font:inherit;font-weight:700;font-size:15px;border-radius:10px;min-height:44px;padding:10px 16px;cursor:pointer;border:2px solid #101418}
+.pri{background:#101418;color:#fff}
+#msg{font-size:14px;margin-top:10px;min-height:1em}
+#det{border:1.5px solid var(--line);border-radius:16px;padding:6px 20px 16px}
+table{width:100%;border-collapse:collapse;font-size:15px}
+td{padding:11px 0;border-bottom:1px solid var(--line);vertical-align:top}
+td.v{text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums;font-weight:700;padding-left:12px}
+td small{display:block;color:var(--mute);font-size:13px;font-weight:400;margin-top:2px}
+tr.tot td{border-bottom:0;font-weight:800;font-size:17px;padding-top:14px}
+h2{font-size:22px;margin:18px 0 6px}
+h3{font-size:17px;margin:18px 0 4px}
+.av{background:var(--card);border-radius:10px;padding:10px 12px;font-size:14px;margin-top:10px}
+.err{color:var(--bad);font-weight:600}
+.info{max-width:76ch;margin-top:44px}
+.info p,.info li{color:var(--ink)}
+.info table{max-width:560px;margin:8px 0}
+.info th{text-align:left;font-size:14px;color:var(--mute);font-weight:600;padding:6px 0;border-bottom:1px solid var(--line)}
+.info td{padding:8px 0}
+details{border-top:1px solid var(--line);padding:10px 0}
+summary{font-weight:700;cursor:pointer;min-height:44px;display:flex;align-items:center}
+.nota{color:var(--mute);font-size:14px;max-width:80ch}
+a{color:var(--blue)}
+@media(prefers-reduced-motion:reduce){#total{transition:none}}
+</style></head><body>
+<main class="band">
+<h1>Calculadora del décimo cuarto sueldo 2027</h1>
+<p class="lead">Escribe tus datos y mira al instante cuánto te toca de décimo cuarto en Ecuador, qué fechas cubre y hasta cuándo te lo deben pagar. Ya usa el salario básico de $500 de 2027.</p>
+<div class="grid">
+<section id="sum" aria-live="polite">
+<div class="k" id="sumk">Tu décimo cuarto</div>
+<div id="total">$0,00</div>
+<div class="s" id="sumline">Completa tus datos.</div>
+<div class="pago" id="pagoline"></div>
+<div class="btns"><button class="pri" id="copy" type="button">Copiar resumen</button></div>
+<div id="msg"></div>
+</section>
+<form id="form" novalidate>
+<fieldset><label for="ciudad">Ciudad donde trabajas</label><select id="ciudad"><option value="">Elige tu ciudad (opcional)</option><optgroup label="Costa"><option value="Guayaquil" data-r="costa">Guayaquil</option><option value="Durán" data-r="costa">Durán</option><option value="Samborondón" data-r="costa">Samborondón</option><option value="Daule" data-r="costa">Daule</option><option value="Milagro" data-r="costa">Milagro</option><option value="Machala" data-r="costa">Machala</option><option value="Manta" data-r="costa">Manta</option><option value="Portoviejo" data-r="costa">Portoviejo</option><option value="Esmeraldas" data-r="costa">Esmeraldas</option><option value="Santa Elena" data-r="costa">Santa Elena</option><option value="Salinas" data-r="costa">Salinas</option><option value="Quevedo" data-r="costa">Quevedo</option><option value="Babahoyo" data-r="costa">Babahoyo</option><option value="Santo Domingo" data-r="costa">Santo Domingo</option></optgroup><optgroup label="Galápagos"><option value="Puerto Ayora" data-r="costa">Puerto Ayora</option><option value="Puerto Baquerizo Moreno" data-r="costa">Puerto Baquerizo Moreno</option></optgroup><optgroup label="Sierra"><option value="Quito" data-r="sierra">Quito</option><option value="Cuenca" data-r="sierra">Cuenca</option><option value="Ambato" data-r="sierra">Ambato</option><option value="Riobamba" data-r="sierra">Riobamba</option><option value="Loja" data-r="sierra">Loja</option><option value="Ibarra" data-r="sierra">Ibarra</option><option value="Latacunga" data-r="sierra">Latacunga</option><option value="Otavalo" data-r="sierra">Otavalo</option><option value="Tulcán" data-r="sierra">Tulcán</option><option value="Guaranda" data-r="sierra">Guaranda</option><option value="Azogues" data-r="sierra">Azogues</option></optgroup><optgroup label="Amazonía"><option value="Tena" data-r="sierra">Tena</option><option value="Puyo" data-r="sierra">Puyo</option><option value="Macas" data-r="sierra">Macas</option><option value="Nueva Loja" data-r="sierra">Nueva Loja</option><option value="Coca" data-r="sierra">Coca</option><option value="Zamora" data-r="sierra">Zamora</option></optgroup><option value="Otra" data-r="">Otra ciudad</option></select><div class="hint">Al elegirla, la región se marca sola.</div></fieldset>
+<fieldset><span class="lab" id="lreg">Región donde trabajas</span><div class="seg" role="radiogroup" aria-labelledby="lreg">
+<label><input type="radio" name="region" value="costa" checked><span>Costa y Galápagos</span></label>
+<label><input type="radio" name="region" value="sierra"><span>Sierra y Amazonía</span></label></div></fieldset>
+<fieldset><label for="anio">¿Qué pago quieres calcular?</label><select id="anio"></select><div class="hint" id="periodoHint"></div></fieldset>
+<fieldset><label for="entrada">Fecha en que entraste a trabajar</label><input id="entrada" type="date" value="2026-06-01"></fieldset>
+<fieldset><label class="chk"><input type="checkbox" id="salio"><span>Ya salí o voy a salir de este trabajo antes de que termine el período</span></label>
+<div id="salidaBox" hidden><label for="salida">Fecha de salida</label><input id="salida" type="date"></div></fieldset>
+<fieldset><label for="horas">Horas que trabajas a la semana</label><input id="horas" type="number" inputmode="numeric" min="1" max="40" value="40"><div class="hint">Jornada completa son 40 horas. Si trabajas medio tiempo, escribe tus horas y el valor se ajusta solo.</div></fieldset>
+<fieldset><label class="chk"><input type="checkbox" id="mensual"><span>Cobro el décimo cuarto cada mes en mi rol de pagos</span></label></fieldset>
+<p class="hint">Los datos de ejemplo son de una persona ficticia; cámbialos por los tuyos.</p>
+</form>
+<section id="det"><h2>Detalle del cálculo</h2><div id="tabla"></div><div id="avisos"></div></section>
+</div>
+
+<article class="info">
+<h2>¿Qué es el décimo cuarto sueldo?</h2>
+<p>El décimo cuarto sueldo (o décima cuarta remuneración) es un pago extra que recibe en Ecuador todo trabajador con relación de dependencia, sin importar cuánto gane. Equivale a un salario básico unificado por cada año trabajado y está en el artículo 113 del Código del Trabajo. Se paga antes del inicio de clases de cada región, para ayudar con los gastos escolares.</p>
+
+<h2>¿Cuánto es el décimo cuarto en 2027?</h2>
+<p>Se calcula con el salario básico vigente en la fecha de pago. El básico de 2027 es de <b>$500</b> (Decreto Ejecutivo 538, del 23 de noviembre de 2026), así que quien trabajó todo el período a tiempo completo recibirá $500, tanto en marzo como en agosto de 2027. En 2026 fueron $482.</p>
+
+<h2>¿Cuándo se paga el décimo cuarto?</h2>
+<table><thead><tr><th>Región</th><th>Período que cubre</th><th>Se paga hasta</th></tr></thead><tbody>
+<tr><td>Costa y Galápagos</td><td>1 de marzo al último día de febrero</td><td>15 de marzo</td></tr>
+<tr><td>Sierra y Amazonía</td><td>1 de agosto al 31 de julio</td><td>15 de agosto</td></tr>
+</tbody></table>
+<p>En 2027 el 15 de marzo cae lunes y el 15 de agosto cae domingo.</p>
+
+<h2>¿Cómo se calcula el décimo cuarto proporcional?</h2>
+<p>Si no trabajaste el período completo, recibes la parte que te corresponde:</p>
+<p><b>Décimo cuarto = salario básico ÷ 360 × días trabajados en el período</b></p>
+<p>Es lo mismo que dividir el básico para 12 y multiplicarlo por los meses trabajados. Por ejemplo, si entraste a trabajar en Guayaquil el 1 de junio de 2026, hasta el 28 de febrero de 2027 llevas 9 meses: $500 ÷ 12 × 9 = <b>$375</b>, a pagarse hasta el 15 de marzo de 2027.</p>
+
+<h3>Si trabajas medio tiempo</h3>
+<p>En jornada parcial el décimo cuarto es proporcional a tus horas. Con 20 horas a la semana recibes la mitad: $250 por un período completo en 2027.</p>
+
+<h3>Si lo cobras cada mes</h3>
+<p>La ley dice que el décimo cuarto se paga cada mes como la doceava parte del básico ($41,67 en 2027). Si quieres cobrarlo todo junto en marzo o agosto, debes pedirlo por escrito a tu empleador. Si ya lo cobras cada mes, en marzo o agosto no te toca un pago aparte.</p>
+
+<h3>Si sales del trabajo</h3>
+<p>Te deben pagar la parte proporcional al momento de tu salida, junto con tu liquidación. ¿Saliste de tu trabajo? Calcula todo lo que te deben con la <a href="https://calculadora-liquidacion-psi.vercel.app/">calculadora de liquidación laboral</a>.</p>
+
+<h2>Preguntas frecuentes</h2>
+<details><summary>¿Me toca décimo cuarto si gano más del básico?</summary><p>Sí. Lo reciben todos los trabajadores con relación de dependencia, y el valor es el mismo para todos: un salario básico por año completo, sin importar tu sueldo.</p></details>
+<details><summary>¿Me toca décimo cuarto si trabajo medio tiempo?</summary><p>Sí. En jornada parcial el décimo cuarto es proporcional a tus horas. Por ejemplo, con 20 horas a la semana recibes la mitad de lo que recibiría alguien de 40 horas.</p></details>
+<details><summary>¿Qué región me toca si vivo en un lugar y trabajo en otro?</summary><p>Cuenta la región donde trabajas, no donde vives. Si no estás seguro, pregúntale a tu empleador cuál usa en tu rol de pagos.</p></details>
+<details><summary>¿Qué pasa si salgo del trabajo antes de marzo o agosto?</summary><p>Te deben pagar la parte proporcional del décimo cuarto al momento de tu salida, junto con tu liquidación.</p></details>
+<details><summary>¿Qué hago si no me pagan el décimo cuarto?</summary><p>Puedes presentar una denuncia en el Ministerio del Trabajo. El Ministerio puede multar al empleador que no paga a tiempo.</p></details>
+
+<p class="nota" style="margin-top:24px">Cálculo referencial con el artículo 113 del Código del Trabajo y el salario básico de $500 de 2027 ($482 en 2026). Los meses se cuentan de 30 días. No reemplaza el cálculo de tu empleador ni la asesoría de un abogado; compruébalo en el Ministerio del Trabajo.</p>
+</article>
+</main>
+<script>
+{
+const nf=new Intl.NumberFormat('es-EC',{style:'currency',currency:'USD',minimumFractionDigits:2});
+const money=x=>nf.format(x).replace(/ /g,' ');
+const SBU={2025:470,2026:482,2027:500};
+const sbuDe=y=>SBU[y]||(y<2025?SBU[2025]:SBU[2027]);
+const MES=['enero','febrero','marzo','abril','mayo','junio','julio','agosto','septiembre','octubre','noviembre','diciembre'];
+const DIA=['domingo','lunes','martes','miércoles','jueves','viernes','sábado'];
+function pd(s){const[y,m,d]=s.split('-').map(Number);return{y,m,d}}
+function lastDay(y,m){return new Date(y,m,0).getDate()}
+const key=a=>a.y*400+a.m*32+a.d;
+const later=(a,b)=>key(a)>=key(b)?a:b, earlier=(a,b)=>key(a)<=key(b)?a:b;
+function d360(a,b){const d1=Math.min(a.d,30),d2=b.d>=lastDay(b.y,b.m)?30:Math.min(b.d,30);return(b.y-a.y)*360+(b.m-a.m)*30+(d2-d1)+1}
+const larga=a=>`${a.d} de ${MES[a.m-1]} de ${a.y}`;
+const conDia=a=>`${DIA[new Date(a.y,a.m-1,a.d).getDay()]} ${larga(a)}`;
+const r2=x=>Math.round(x*100)/100;
+function periodo(region,Y){return region==='sierra'?{ini:{y:Y-1,m:8,d:1},fin:{y:Y,m:7,d:31},pago:{y:Y,m:8,d:15},mes:'agosto'}:{ini:{y:Y-1,m:3,d:1},fin:{y:Y,m:2,d:lastDay(Y,2)},pago:{y:Y,m:3,d:15},mes:'marzo'}}
+function proximoPago(region,hoy){const p=periodo(region,hoy.y);return key(hoy)<=key(p.pago)?hoy.y:hoy.y+1}
+
+function calcular(i,hoy){
+  const P=periodo(i.region,i.anio),e=pd(i.entrada);
+  const horas=Math.min(40,Math.max(0,+i.horas||0));if(!(horas>0))return{error:'Escribe cuántas horas trabajas a la semana.'};
+  const factor=horas/40;
+  let s=null;if(i.salio){if(!/^\d{4}-\d{2}-\d{2}$/.test(i.salida||''))return{error:'Escribe tu fecha de salida.'};s=pd(i.salida);if(key(s)<key(e))return{error:'La salida tiene que ser después de la entrada.'}}
+  const ini=later(e,P.ini);
+  const saleAntes=s&&key(s)<key(P.fin);
+  const fin=saleAntes?s:P.fin;
+  if(key(fin)<key(P.ini)||key(ini)>key(P.fin)||key(fin)<key(ini))return{P,fuera:true,factor,horas};
+  const dias=Math.min(360,d360(ini,fin));
+  const sbu=saleAntes?sbuDe(s.y):sbuDe(i.anio);
+  const monto=r2(sbu*dias/360*factor),mensual=r2(sbu/12*factor);
+  let hoyMonto=null;
+  if(!saleAntes&&key(hoy)>=key(ini)&&key(hoy)<key(P.fin))hoyMonto=r2(sbu*d360(ini,hoy)/360*factor);
+  return{P,ini,fin,dias,sbu,factor,horas,monto,mensual,saleAntes,salida:s,hoyMonto,empiezaAntes:key(e)<=key(P.ini)};
+}
+
+const $=id=>document.getElementById(id);
+const hoyD=new Date(),HOY={y:hoyD.getFullYear(),m:hoyD.getMonth()+1,d:hoyD.getDate()};
+const ids=['ciudad','anio','entrada','salio','salida','horas','mensual'];
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const region=()=>document.querySelector('input[name=region]:checked').value;
+function llenarAnios(){
+  const reg=region(),Y=proximoPago(reg,HOY),prev=$('anio').value;
+  $('anio').innerHTML=[Y,Y-1].map(y=>{const P=periodo(reg,y);return`<option value="${y}">${P.mes[0].toUpperCase()+P.mes.slice(1)} de ${y} (lo que se paga ese mes)</option>`}).join('');
+  if([String(Y),String(Y-1)].includes(prev))$('anio').value=prev;
+}
+function leer(){const o={};for(const k of ids){const el=$(k);o[k]=el.type==='checkbox'?el.checked:el.value}o.region=region();o.anio=+o.anio;return o}
+try{const g=JSON.parse(localStorage.getItem('d14-ec')||'null');if(g){const r=document.querySelector(`input[name=region][value="${g.region}"]`);if(r)r.checked=true;llenarAnios();for(const k of ids)if(k in g){const el=$(k);if(el.type==='checkbox')el.checked=!!g[k];else el.value=g[k]}}}catch(e){}
+if(!$('anio').options.length)llenarAnios();
+let ult=null,datos=null;
+function render(){
+  for(const r of document.querySelectorAll('input[name=region]'))r.closest('label').classList.toggle('on',r.checked);
+  $('salidaBox').hidden=!$('salio').checked;
+  datos=leer();try{localStorage.setItem('d14-ec',JSON.stringify(datos))}catch(e){}
+  const P0=periodo(datos.region,datos.anio);
+  $('periodoHint').textContent=`Cubre del ${larga(P0.ini)} al ${larga(P0.fin)}.`;
+  $('avisos').innerHTML='';$('pagoline').textContent='';$('sumk').textContent='Tu décimo cuarto';
+  if(!/^\d{4}-\d{2}-\d{2}$/.test(datos.entrada)){ult=null;$('total').textContent='$0,00';$('sumline').textContent='Escribe tu fecha de entrada.';$('tabla').innerHTML='<p class="err">Falta tu fecha de entrada.</p>';return}
+  ult=calcular(datos,HOY);
+  if(ult.error){$('total').textContent='$0,00';$('sumline').textContent=ult.error;$('tabla').innerHTML=`<p class="err">${esc(ult.error)}</p>`;ult=null;return}
+  if(ult.fuera){$('total').textContent='$0,00';$('sumline').textContent='No trabajaste dentro de este período.';$('tabla').innerHTML=`<p>Este pago cubre del ${larga(ult.P.ini)} al ${larga(ult.P.fin)}, y tus fechas quedan fuera. Prueba con el otro pago de la lista.</p>`;return}
+  const u=ult,meses=Math.floor(u.dias/30),dd=u.dias%30;
+  const tiempo=`${meses} mes${meses!==1?'es':''}${dd?` y ${dd} día${dd!==1?'s':''}`:''}`;
+  const jornada=u.horas<40?` · jornada de ${u.horas} horas`:'';
+  if(datos.mensual){
+    $('sumk').textContent='Lo recibes cada mes en tu rol';
+    $('total').textContent=money(u.mensual);
+    $('sumline').textContent=`Suma ${money(u.monto)} en ${tiempo} trabajados${jornada}.`;
+    $('pagoline').textContent=`En ${u.P.mes} no te toca un pago aparte, porque ya lo cobras mes a mes.`;
+  }else{
+    $('total').textContent=money(u.monto);
+    $('sumline').textContent=`${tiempo} trabajados en el período${jornada}.`;
+    $('pagoline').textContent=u.saleAntes?`Te lo deben pagar al salir (${larga(u.salida)}), junto con tu liquidación.`:`Te lo deben pagar hasta el ${conDia(u.P.pago)}.`;
+  }
+  let h='<table><tbody>';
+  h+=`<tr><td>Salario básico usado<small>${u.saleAntes?'el vigente en tu fecha de salida':'el vigente en la fecha de pago'}</small></td><td class="v">${money(u.sbu)}</td></tr>`;
+  h+=`<tr><td>Días trabajados en el período<small>del ${larga(u.ini)} al ${larga(u.fin)}, meses de 30 días</small></td><td class="v">${u.dias} de 360</td></tr>`;
+  if(u.horas<40)h+=`<tr><td>Ajuste por jornada parcial<small>${u.horas} de 40 horas semanales</small></td><td class="v">× ${(u.factor*100).toLocaleString('es-EC',{maximumFractionDigits:1})}%</td></tr>`;
+  h+=`<tr class="tot"><td>Décimo cuarto del período<small>${money(u.sbu)} ÷ 360 × ${u.dias} días${u.horas<40?` × ${u.horas}/40`:''}</small></td><td class="v">${money(u.monto)}</td></tr></tbody></table>`;
+  $('tabla').innerHTML=h;
+  const av=[];
+  if(u.hoyMonto!==null&&!datos.mensual)av.push(`Hasta hoy llevas ganados ${money(u.hoyMonto)}. El total de arriba es lo que tendrás si sigues trabajando hasta el ${larga(u.P.fin)}.`);
+  if(!u.saleAntes&&key(HOY)>key(u.P.pago)&&!datos.mensual)av.push(`Este pago ya venció el ${larga(u.P.pago)}. Si no te lo pagaron, puedes reclamarlo en el Ministerio del Trabajo.`);
+  if(datos.anio>=2028||u.saleAntes&&u.salida.y>=2028)av.push('Aún no se conoce el salario básico de 2028; se usó el de 2027.');
+  if(+datos.horas>40)av.push('Se tomaron 40 horas, que es la jornada completa.');
+  $('avisos').innerHTML=av.map(t=>`<div class="av">${esc(t)}</div>`).join('');
+  $('total').style.transform='scale(1.03)';setTimeout(()=>$('total').style.transform='',180);
+}
+document.querySelectorAll('input[name=region]').forEach(r=>r.addEventListener('change',()=>{llenarAnios();render()}));
+$('ciudad').addEventListener('change',()=>{const r=$('ciudad').selectedOptions[0]?.dataset.r;if(r){const el=document.querySelector(`input[name=region][value="${r}"]`);if(el&&!el.checked){el.checked=true;llenarAnios()}}render()});
+$('form').addEventListener('input',render);$('form').addEventListener('change',render);$('form').addEventListener('submit',e=>e.preventDefault());
+function texto(){
+  if(!ult||ult.fuera)return'';const u=ult;
+  const L=['Décimo cuarto sueldo (cálculo referencial)',`Región: ${datos.region==='sierra'?'Sierra y Amazonía':'Costa y Galápagos'}${datos.ciudad?' · Ciudad: '+datos.ciudad:''}`,`Período: del ${larga(u.ini)} al ${larga(u.fin)} (${u.dias} días)`,`Salario básico usado: ${money(u.sbu)}${u.horas<40?` · Jornada: ${u.horas} horas semanales`:''}`,`Décimo cuarto: ${money(u.monto)}`];
+  if(datos.mensual)L.push(`Cobrado cada mes: ${money(u.mensual)} al mes`);else L.push(u.saleAntes?'Se paga al salir, con la liquidación.':`Se paga hasta el ${larga(u.P.pago)}.`);
+  L.push('','Cálculo referencial; no reemplaza el cálculo oficial.');return L.join('\n')}
+const msg=t=>{$('msg').textContent=t};
+$('copy').addEventListener('click',()=>{const t=texto();if(!t){msg('Completa tus datos primero.');return}navigator.clipboard.writeText(t).then(()=>msg('Resumen copiado.')).catch(()=>msg('No se pudo copiar en esta vista.'))});
+render();
+}
+</script></body></html>
